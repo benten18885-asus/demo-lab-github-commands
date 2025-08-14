@@ -67,7 +67,7 @@ class Cat extends Animal {
 }
 
 // Main class to test the inheritance
-public class InheritanceDemo {
+public class animals {
     public static void main(String[] args) {
         // Create a Dog object
         Dog myDog = new Dog("Buddy", "Golden Retriever");
